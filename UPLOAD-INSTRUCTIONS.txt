@@ -1,0 +1,32 @@
+GitHub Pages — upload without Node.js
+=====================================
+
+This folder is the complete, pre-built website (static HTML/CSS/JS).
+Nothing needs to be installed or compiled.
+
+Files:
+  index.html        the application
+  assets/           bundled JS + CSS
+  .nojekyll         tells GitHub Pages not to process the files
+
+Steps (all in the browser):
+
+1. Go to github.com → New repository → name it (e.g. workplace-org-chart),
+   set it Public (or Private if your plan supports private Pages), Create.
+
+2. On the empty repo page choose "uploading an existing file",
+   then drag ALL contents of this folder in — index.html, the assets
+   folder, and .nojekyll — and Commit.
+   (If .nojekyll is hidden by Windows Explorer, enable "Hidden items"
+   in the View menu, or skip it — the site still works without it.)
+
+3. Repository → Settings → Pages → under "Build and deployment"
+   set Source: "Deploy from a branch", Branch: main, Folder: / (root),
+   Save.
+
+4. Wait ~1 minute. The site is live at:
+   https://<your-username>.github.io/<repo-name>/
+
+The build uses relative paths, so it works at any Pages URL — no
+configuration needed. To publish future updates, just upload a newly
+built index.html + assets over the old ones.
